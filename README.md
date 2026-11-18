@@ -1,6 +1,6 @@
 # Mohavi Group
 
-React 18 + Vite + Tailwind CSS 3 + React Router. Fonts (DM Sans, Libre Baskerville) are bundled via Fontsource, so no external font requests.
+React 18 + Vite + Tailwind CSS 4 + React Router 7. Fonts (DM Sans, Libre Baskerville) are bundled via Fontsource, so no external font requests.
 
 ## Run
 ```
@@ -11,7 +11,7 @@ Production build: `npm run build`
 
 ## Pages
 - `/` Home, `/contact` Contact (validated enquiry form)
-- `/about` and `/businesses` are placeholders until those designs are provided
+- `/about` is implemented; `/businesses` is a placeholder until that design is provided
 
 ## Where things live
 - `public/images/` photos and logos cut from the design PNGs (replace with Figma exports for full quality)
