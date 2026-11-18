@@ -11,16 +11,16 @@ const breaks = {
 export default function BusinessStrip({ heading, text }) {
   return (
     <section className="bg-mist">
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-[13.5px] pt-10 lg:grid-cols-[670px_1fr] lg:gap-0 lg:pl-[66px] lg:pr-0">
-        <div>
+      <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-[13.5px] pt-10 xl:grid-cols-[670px_1fr] xl:gap-0 xl:pl-[66px] xl:pr-0">
+        <div className="min-w-0">
           <p className="eyebrow">Our Businesses</p>
           <h2 className="mt-[13px] text-[34px] leading-[40.5px]">{heading}</h2>
           <p className="mt-[14px] max-w-[520px] text-[16px] leading-[23px]">{text}</p>
           <Link to="/businesses" className="btn mt-[15px] h-[44px] w-[246px] px-[22px]">Explore Our Businesses <ArrowRight size={20} strokeWidth={1.5} /></Link>
         </div>
-        <ul className="grid grid-cols-2 content-start gap-y-[53px] sm:grid-cols-3 lg:mt-[13.5px] lg:auto-rows-[22px] lg:grid-cols-[repeat(3,217.8px)] lg:justify-start">
+        <ul className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 xl:mt-[13.5px] xl:grid-cols-3 xl:justify-start">
           {businesses.map((b) => (
-            <li key={b.key} className="h-[22px] w-[155px] border-l-[3px] border-gold pl-3 text-[15.2px] leading-[22px]"><span className="block w-[200px]">{breaks[b.key] || b.name}</span></li>
+            <li key={b.key} className="min-w-0 w-full border-l-[3px] border-gold pl-3 text-[15.2px] leading-[22px]"><span className="block w-full max-w-[200px]">{breaks[b.key] || b.name}</span></li>
           ))}
         </ul>
       </div>

@@ -13,40 +13,40 @@ const values = [
   ['Community', 'Create jobs, develop skills and respect our land and communities.'],
   ['Resilience', 'We endure, learn and adapt through tough markets and times.'],
 ]
-const wrap = 'mx-auto max-w-[1440px] px-5 lg:pl-[66px] lg:pr-[66px]'
+const wrap = 'mx-auto w-full max-w-[1440px] px-5 sm:px-8 xl:px-[66px]'
 
 export default function About() {
   return (
     <>
       <Hero height={360} position="center 11%">
-        <p className="absolute left-5 right-5 top-[27px] text-[12px] leading-4 lg:left-[66px] lg:right-auto"><Link to="/">Home</Link> &nbsp;/&nbsp; About Us</p>
-        <p className="eyebrow absolute left-5 right-5 top-[86px] text-gold lg:left-[66px] lg:right-auto">About Mohavi Group</p>
-        <h1 className="absolute left-5 right-5 top-[116px] text-[44px] leading-[52.5px] lg:left-[66px] lg:right-auto">Strength. Wisdom.<br />Unity.</h1>
-        <p className="absolute left-5 right-5 top-[244px] text-[16px] leading-6 lg:left-[66px] lg:right-auto">A diversified business group built on strength, wisdom and unity.<br />Nine business units. One vision: lasting value.</p>
+        <p className="absolute left-5 right-5 top-[24px] text-[11px] leading-4 sm:text-[12px] lg:left-[66px] lg:right-auto"><Link to="/">Home</Link> &nbsp;/&nbsp; About Us</p>
+        <p className="eyebrow absolute left-5 right-5 top-[76px] text-gold sm:top-[86px] lg:left-[66px] lg:right-auto">About Mohavi Group</p>
+        <h1 className="absolute left-5 right-5 top-[102px] text-[34px] leading-[40px] sm:top-[116px] sm:text-[44px] sm:leading-[52.5px] lg:left-[66px] lg:right-auto">Strength. Wisdom.<br />Unity.</h1>
+        <p className="absolute left-5 right-5 top-[212px] text-[15px] leading-6 sm:top-[244px] sm:text-[16px] lg:left-[66px] lg:right-auto">A diversified business group built on strength, wisdom and unity.<br />Nine business units. One vision: lasting value.</p>
       </Hero>
 
       <section className="bg-paper">
-        <div className={`${wrap} grid gap-10 py-12 lg:grid-cols-[782px_525.5px] lg:items-start lg:gap-0 lg:py-0 lg:pb-[26px] lg:pt-[44px]`}>
-          <div>
+        <div className={`${wrap} grid gap-10 py-12 lg:grid-cols-[3fr_2fr] lg:items-start lg:gap-0 lg:py-0 lg:pb-[26px] lg:pt-[44px]`}>
+          <div className="min-w-0">
             <p className="eyebrow">Who we are</p>
-            <h2 className="mt-[15px] text-[34px] leading-[40px]">Diverse expertise.<br />One shared vision.</h2>
+            <h2 className="mt-[15px] text-[30px] leading-[36px] sm:text-[34px] sm:leading-[40px]">Diverse expertise.<br />One shared vision.</h2>
             <p className="mt-[19.5px] max-w-[700px] text-[16px] leading-[23px]">Nine business units span Technology, Mining, Property, Accounting Services and more —<br />creating lasting value for clients, people and communities.</p>
             <p className="mt-[27px] max-w-[720px] text-[16px] leading-[23px]">Founded on the belief that diversity is strength, we share knowledge, resources and values to<br />achieve more together.</p>
           </div>
-          <img src="/images/about-meeting.jpg" alt="Colleagues in a meeting" className="h-auto w-[525.5px] max-w-full" decoding="async" />
+          <img src="/images/about-meeting.jpg" alt="Colleagues in a meeting" className="h-auto w-full min-w-0" decoding="async" />
         </div>
       </section>
 
       <section className="bg-ink text-white">
-        <div className={`${wrap} grid gap-10 py-12 lg:h-[239px] lg:grid-cols-[654px_1fr] lg:gap-0 lg:py-0 lg:pt-[41px]`}>
-          <div className="lg:pr-[40px]">
+        <div className={`${wrap} grid gap-10 py-12 lg:min-h-[239px] lg:grid-cols-2 lg:gap-0 lg:py-0 lg:pt-[41px]`}>
+          <div className="min-w-0 lg:pr-[40px]">
             <p className="eyebrow text-gold">Our mission</p>
-            <h2 className="mt-[20px] text-[27px] leading-[34px]">Africa’s most trusted group.</h2>
+            <h2 className="mt-[20px] text-[24px] leading-[30px] sm:text-[27px] sm:leading-[34px]">Africa’s most trusted group.</h2>
             <p className="mt-[24px] text-[16px] leading-[23px]">To be Africa’s most trusted diversified group, uniting strength, wisdom and<br />innovation to build lasting value and uplift our employees, businesses and<br />communities.</p>
           </div>
-          <div className="border-white/20 lg:h-[159px] lg:border-l lg:pl-[40px]">
+          <div className="min-w-0 border-t border-white/20 pt-8 lg:min-h-[159px] lg:border-l lg:border-t-0 lg:pl-[40px] lg:pt-0">
             <p className="eyebrow text-gold">Our vision</p>
-            <h2 className="mt-[20px] text-[27px] leading-[34px]">A legacy of excellence.</h2>
+            <h2 className="mt-[20px] text-[24px] leading-[30px] sm:text-[27px] sm:leading-[34px]">A legacy of excellence.</h2>
             <p className="mt-[24px] text-[16px] leading-[23px]">To leverage our collective expertise to deliver innovative, reliable and ethical<br />solutions that drive growth, empower people and build a legacy of excellence.</p>
           </div>
         </div>
@@ -55,10 +55,10 @@ export default function About() {
       <section className="bg-white">
         <div className={`${wrap} pb-[31.5px] pt-[36px]`}>
           <p className="eyebrow">What guides us</p>
-          <h2 className="mt-[12px] text-[34px] leading-[40px]">Our core values</h2>
+          <h2 className="mt-[12px] text-[30px] leading-[36px] sm:text-[34px] sm:leading-[40px]">Our core values</h2>
           <ul className="mt-[25.5px] grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {values.map(([t, d]) => (
-              <li key={t} className="bg-paper px-[20.5px] pt-[20px] lg:h-[146px]">
+              <li key={t} className="h-full bg-paper px-[20.5px] pt-[20px] lg:min-h-[146px]">
                 <h3 className="font-sans! text-[18.3px] font-semibold leading-6">{t}</h3>
                 <p className="mt-[12px] text-[15px] leading-[21px]">{d}</p>
               </li>
@@ -73,11 +73,11 @@ export default function About() {
       />
 
       <section className="bg-white">
-        <div className={`${wrap} grid gap-10 py-10 lg:grid-cols-[584px_1fr] lg:items-start lg:gap-0 lg:py-0 lg:pt-[39.5px] lg:h-[299px]`}>
-          <img src="/images/about-plant.jpg" alt="Hands holding a seedling" className="h-auto w-[525.5px] max-w-full" loading="lazy" decoding="async" />
-          <div>
+        <div className={`${wrap} grid gap-10 py-10 lg:grid-cols-[3fr_4fr] lg:items-start lg:gap-12 lg:py-0 lg:pt-[39.5px] lg:min-h-[299px] xl:gap-16`}>
+          <img src="/images/about-plant.jpg" alt="Hands holding a seedling" className="aspect-[3/2] w-full min-w-0 object-cover" loading="lazy" decoding="async" />
+          <div className="min-w-0">
             <p className="eyebrow">Beyond business</p>
-            <h2 className="mt-[12px] text-[32px] leading-[39.5px]">Growing businesses.<br />Strengthening communities.</h2>
+            <h2 className="mt-[12px] text-[30px] leading-[36px] sm:text-[32px] sm:leading-[39.5px]">Growing businesses.<br />Strengthening communities.</h2>
             <p className="mt-[22px] max-w-[760px] text-[16px] leading-[23px]">We create jobs, develop skills and respect the land and communities around us. Through the<br />Mohavi Foundation, we help build a better future.</p>
             <a href="#" className="mt-[33px] inline-block text-[15.3px] leading-5 underline underline-offset-2">Discover Mohavi Foundation</a>
           </div>
@@ -85,10 +85,12 @@ export default function About() {
       </section>
 
       <section className="bg-ink text-white">
-        <div className={`${wrap} relative py-12 lg:h-[179px] lg:py-0`}>
-          <h2 className="text-[32px] leading-[40px] lg:pt-[41px]">Let’s build a stronger tomorrow.</h2>
-          <p className="mt-[23px] text-[16px] leading-[23px]">Connect with Mohavi Group to explore opportunities across our businesses.</p>
-          <Link to="/contact" className="btn mt-6 h-[42px] w-[151px] justify-center gap-[2px] text-[15px]! lg:absolute lg:left-[1160px] lg:top-[67px] lg:mt-0">Get in Touch <ArrowRight size={20} strokeWidth={1.5} /></Link>
+        <div className={`${wrap} flex flex-col gap-6 py-12 xl:min-h-[179px] xl:flex-row xl:items-center xl:justify-between xl:py-0`}>
+          <div className="min-w-0 xl:flex-1">
+            <h2 className="text-[30px] leading-[36px] sm:text-[32px] sm:leading-[40px]">Let’s build a stronger tomorrow.</h2>
+            <p className="mt-[23px] text-[16px] leading-[23px]">Connect with Mohavi Group to explore opportunities across our businesses.</p>
+          </div>
+          <Link to="/contact" className="btn h-[42px] w-[151px] shrink-0 justify-center gap-[2px] text-[15px]!">Get in Touch <ArrowRight size={20} strokeWidth={1.5} /></Link>
         </div>
       </section>
     </>
