@@ -23,7 +23,7 @@ export function scrollToElement(element) {
     return
   }
 
-  const duration = 1200
+  const duration = 650
   let startTime
 
   const animate = (time) => {

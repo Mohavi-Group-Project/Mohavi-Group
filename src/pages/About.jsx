@@ -62,18 +62,18 @@ export default function About() {
     <>
       {/*HERO section*/}
       <Hero height={435} position="center top">
-        <p className="absolute left-5 right-5 top-[24px] text-[11px] leading-4 sm:text-[12px] lg:left-[66px] lg:right-auto">
+        <p className="text-[11px] leading-4 sm:text-[12px] lg:absolute lg:left-[66px] lg:top-[24px]">
           <Link to="/">Home</Link> &nbsp;/&nbsp; About Us
         </p>
-        <p className="eyebrow absolute left-5 right-5 top-[76px] text-gold sm:top-[86px] lg:left-[66px] lg:right-auto">
+        <p className="eyebrow text-gold lg:absolute lg:left-[66px] lg:top-[86px]">
           About Mohavi Group
         </p>
-        <h1 className="absolute left-5 right-5 top-[102px] text-[34px] leading-[40px] sm:top-[116px] sm:text-[44px] sm:leading-[52.5px] lg:left-[66px] lg:right-auto">
+        <h1 className="text-[34px] leading-[40px] sm:text-[38px] sm:leading-[44px] lg:absolute lg:left-[66px] lg:top-[116px] lg:text-[44px] lg:leading-[52.5px]">
           Strength. Wisdom.
           <br />
           Unity.
         </h1>
-        <p className="absolute left-5 right-5 top-[212px] text-[15px] leading-6 sm:top-[244px] sm:text-[16px] lg:left-[66px] lg:right-auto">
+        <p className="text-[14px] leading-[21px] sm:text-[15px] lg:absolute lg:left-[66px] lg:top-[244px] lg:text-[16px] lg:leading-6">
           A diversified business group built on strength, wisdom and unity.
           <br />
           Nine business units. One vision: lasting value.
@@ -160,7 +160,7 @@ export default function About() {
             The principles that shape how we work, grow and serve our communities.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {values.map(({ title, description, Icon }, index) => (
+            {values.map(({ title, description, Icon }) => (
               <li
                 key={title}
                 className="group relative h-full min-h-[205px] overflow-hidden rounded-[6px] border border-line bg-white p-5 shadow-sm transition duration-300 hover:border-gold/60 hover:shadow-[0_12px_28px_rgba(16,35,48,0.12)]"
@@ -168,9 +168,6 @@ export default function About() {
                 <div className="flex items-start justify-between">
                   <span className="inline-flex h-[52px] w-[52px] items-center justify-center rounded-full bg-gold/10 text-deep transition-colors duration-300 group-hover:bg-gold group-hover:text-white">
                     <Icon size={25} strokeWidth={1.6} aria-hidden="true" />
-                  </span>
-                  <span className="font-serif text-[25px] leading-none text-gold/60">
-                    {String(index + 1).padStart(2, "0")}
                   </span>
                 </div>
                 <h3 className="mt-5 font-sans! text-[18px] font-semibold leading-6 text-ink">
@@ -232,12 +229,12 @@ export default function About() {
               <br />
               Mohavi Foundation, we help build a better future.
             </p>
-            <a
-              href="#"
+            <Link
+              to="/businesses"
               className="mt-[33px] inline-block text-[15.3px] leading-5 underline underline-offset-2"
             >
               Discover Mohavi Foundation
-            </a>
+            </Link>
           </div>
         </div>
       </section>

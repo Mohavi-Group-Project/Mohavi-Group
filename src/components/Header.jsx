@@ -20,7 +20,7 @@ const businessMenuItems = businessOrder.map((key) =>
 );
 
 const linkCls = ({ isActive }) =>
-  `relative text-[14px] leading-[22px] ${isActive ? "font-semibold after:absolute after:left-0 after:right-0 after:-bottom-[5px] after:h-[2px] after:bg-gold" : ""}`;
+  `relative py-2 text-[14px] leading-[22px] ${isActive ? "font-semibold after:absolute after:left-0 after:right-0 after:-bottom-[5px] after:h-[2px] after:bg-gold" : ""}`;
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -219,6 +219,12 @@ export default function Header() {
               </NavLink>
             ),
           )}
+          <Link
+            to="/contact"
+            className="btn mt-2 h-[44px] w-full justify-center gap-[2px] text-[15px]!"
+          >
+            Get in Touch <ArrowRight size={20} strokeWidth={1.5} />
+          </Link>
         </nav>
       )}
     </header>

@@ -2,20 +2,25 @@
 @config "../tailwind.config.js";
 
 @layer base {
-  html { font-family: 'DM Sans', system-ui, sans-serif; }
-  body { @apply bg-paper text-ink antialiased overflow-x-hidden; font-size: 16px; }
+  html { font-family: 'DM Sans', system-ui, sans-serif; overflow-x: clip; }
+  body { @apply bg-paper text-ink antialiased; font-size: 16px; overflow-x: clip; overscroll-behavior-x: none; touch-action: pan-y; }
   h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 400; }
   :focus-visible { outline: 2px solid #CDA45B; outline-offset: 2px; }
 }
 
 @layer components {
   .page { @apply mx-auto w-full max-w-[1440px] pl-5 pr-5 lg:pl-[66px] lg:pr-[59px]; }
+  /* Hero height only applies on desktop; below lg the hero sizes to its content */
+  .hero-inner { min-height: 0; }
+  @media (min-width: 1024px) {
+    .hero-inner { min-height: var(--hero-h, 435px); }
+  }
   .eyebrow { @apply text-[12px] uppercase leading-4 tracking-[0.25em]; }
   .btn {
     @apply inline-flex items-center justify-between rounded-[8px] text-[16px] font-medium leading-none text-deep transition hover:brightness-105;
     background: linear-gradient(90deg, #D4B06A 0%, #C79D53 100%);
   }
-  .field { @apply block h-12 w-full border border-line bg-white px-4 text-[15px] text-ink placeholder:text-muted focus:border-ink focus:outline-none; }
+  .field { @apply block h-12 w-full border border-line bg-white px-4 text-[16px] text-ink placeholder:text-muted focus:border-ink focus:outline-none; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

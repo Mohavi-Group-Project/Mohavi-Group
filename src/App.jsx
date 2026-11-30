@@ -5,7 +5,10 @@ import Footer from "./components/Footer.jsx";
 import Home from "./pages/Home.jsx";
 import Contact from "./pages/Contact.jsx";
 import About from "./pages/About.jsx";
-import Placeholder from "./pages/Placeholder.jsx";
+import PrivacyPolicy from "./pages/PrivacyPolicy.jsx";
+import Terms from "./pages/Terms.jsx";
+import Businesses from "./pages/Businesses.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
 function ScrollTop() {
   const { pathname } = useLocation();
@@ -62,11 +65,11 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route
-            path="/businesses"
-            element={<Placeholder title="Our Businesses" />}
-          />
+          <Route path="/businesses" element={<Businesses />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-use" element={<Terms />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />

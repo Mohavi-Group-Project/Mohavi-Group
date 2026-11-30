@@ -1,4 +1,5 @@
 // from lucide-react library
+import { Link } from "react-router-dom";
 import { ArrowRight, CircleArrowRight } from "lucide-react";
 
 //card varients
@@ -64,6 +65,7 @@ const darkenedCards = new Set([
 export default function BusinessCard({ b }) {
   //b is a prop
   const c = cfg[b.variant];
+  const hasSite = b.href && b.href !== "#";
   return (
     <li
       id={`business-${b.key}`}
@@ -95,21 +97,23 @@ export default function BusinessCard({ b }) {
           </span>
         ))}
       </p>
-      {b.href ? (
+      {hasSite ? (
         <a
           href={b.href}
+          target="_blank"
+          rel="noopener noreferrer"
           className="btn mt-auto mb-[13px] h-[39px] w-[180px] px-[24px] !text-[16px]"
         >
           Visit Website <ArrowRight size={20} strokeWidth={1.5} />
         </a>
       ) : (
-        <a
-          href="#"
-          aria-label={`Learn more about ${b.name}`}
-          className="mt-[6.5px] text-[#E0B56C]"
+        <Link
+          to="/contact"
+          aria-label={`Enquire about ${b.name}`}
+          className="mt-[6.5px] text-[#E0B56C] transition hover:text-white"
         >
           <CircleArrowRight size={26} strokeWidth={1.2} />
-        </a>
+        </Link>
       )}
     </li>
   );
