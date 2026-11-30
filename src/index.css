@@ -12,8 +12,27 @@
   .page { @apply mx-auto w-full max-w-[1440px] pl-5 pr-5 lg:pl-[66px] lg:pr-[59px]; }
   .eyebrow { @apply text-[12px] uppercase leading-4 tracking-[0.25em]; }
   .btn {
-    @apply inline-flex items-center justify-between text-[16px] font-medium leading-none text-deep transition hover:brightness-105;
+    @apply inline-flex items-center justify-between rounded-[8px] text-[16px] font-medium leading-none text-deep transition hover:brightness-105;
     background: linear-gradient(90deg, #D4B06A 0%, #C79D53 100%);
   }
   .field { @apply block h-12 w-full border border-line bg-white px-4 text-[15px] text-ink placeholder:text-muted focus:border-ink focus:outline-none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    transition:
+      opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  main ul > .scroll-reveal:nth-child(2) { transition-delay: 70ms; }
+  main ul > .scroll-reveal:nth-child(3) { transition-delay: 140ms; }
+  main ul > .scroll-reveal:nth-child(4) { transition-delay: 210ms; }
 }

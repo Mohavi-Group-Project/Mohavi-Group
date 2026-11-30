@@ -39,7 +39,7 @@ export default function Contact() {
 
   return (
     <>
-      <Hero height={360} position="center 11%">
+      <Hero height={435} position="center top">
         <p className="absolute left-5 top-[27px] text-[12px] leading-4 lg:left-[66px]"><Link to="/">Home</Link> &nbsp;/&nbsp; Contact Us</p>
         <p className="eyebrow absolute left-5 top-[86px] text-gold lg:left-[66px]">Contact Mohavi Group</p>
         <h1 className="absolute left-5 top-[116px] text-[44px] leading-[52.5px] lg:left-[66px]">Let’s build lasting<br />value, together.</h1>
