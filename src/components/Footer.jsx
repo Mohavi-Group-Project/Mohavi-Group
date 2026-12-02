@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { businesses, contact, navLinks } from "../data.js";
+import { businesses, contact } from "../data.js";
 
 export default function Footer() {
   return (
@@ -25,19 +25,6 @@ export default function Footer() {
           </div>
 
           <div className="xl:absolute xl:left-[467px] xl:top-[28px]">
-            <h3 className="mb-[13px] font-sans! text-[15px] font-medium leading-5">
-              Quick Links
-            </h3>
-            <ul className="flex flex-wrap gap-x-5 gap-y-1 text-[14px] leading-5 xl:block">
-              {navLinks.map((l) => (
-                <li key={l.to}>
-                  <Link to={l.to} className="inline-block py-1.5">{l.label}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="xl:absolute xl:left-[695px] xl:top-[28px]">
             <h3 className="mb-[11.5px] font-sans! text-[15px] font-medium leading-5">
               Our Businesses
             </h3>

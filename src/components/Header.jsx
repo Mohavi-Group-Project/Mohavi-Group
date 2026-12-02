@@ -89,7 +89,7 @@ export default function Header() {
           onClick={() => setBusinessMenuOpen(false)}
         >
           <img src="/images/logo.png" alt="" className="h-[66px] w-[66px]" />
-          <span className="font-serif text-[21px] uppercase leading-none">
+          <span className="font-serif text-[21px] uppercase leading-none [text-shadow:0_0_10px_rgba(205,164,91,0.9),0_0_26px_rgba(205,164,91,0.55)]">
             Mohavi Group
           </span>
         </Link>
